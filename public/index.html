@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#09090f"><title>MK KING MODDED — App Store</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css"></head><body>
+<header class="top"><a class="brand" href="/"><span class="logo">MK</span><span>MK KING <b>MODDED</b><small>APP STORE</small></span></a><button id="adminOpen" class="outline">Admin Panel</button></header>
+<main>
+<section class="hero"><div class="eyebrow">✦ YOUR APK DESTINATION</div><h1>Discover apps.<br><span>Download freely.</span></h1><p>A clean collection of apps, tools and updates — all in one place.</p><div class="stats"><div><b id="appCount">0</b><small>APPS AVAILABLE</small></div><div><b>APK</b><small>DIRECT DOWNLOAD</small></div><div><b>24/7</b><small>ACCESS</small></div></div></section>
+<section class="catalog"><div class="section-head"><div><div class="eyebrow">THE COLLECTION</div><h2>Latest apps</h2></div><input id="search" placeholder="Search apps..." aria-label="Search apps"></div>
+<div id="categories" class="chips"><button class="chip active" data-category="All">All</button></div><div id="apps" class="apps"><div class="empty">Loading apps…</div></div></section>
+</main><footer>© <span id="year"></span> MK KING MODDED <span>•</span> Built for app lovers</footer>
+<div id="modal" class="modal hidden"><div class="dialog"><button class="x" id="close">×</button><div class="eyebrow">SECURE AREA</div><h2>Admin login</h2><p class="muted">Sign in to manage your app collection.</p><form id="loginForm"><input name="username" placeholder="Username" required autocomplete="username"><input name="password" type="password" placeholder="Password" required autocomplete="current-password"><button class="primary">Sign in</button></form><div id="loginError" class="error"></div></div></div>
+<div id="admin" class="modal hidden"><div class="dialog wide"><button class="x" id="adminClose">×</button><div class="admin-head"><div><div class="eyebrow">STORE CONTROL</div><h2>Admin dashboard</h2></div><button id="logout" class="outline">Log out</button></div>
+<form id="uploadForm" class="upload-form"><label>App name<input name="name" required maxlength="80" placeholder="Example: MK Tools"></label><div class="two"><label>Version<input name="version" placeholder="1.0.0"></label><label>Category<input name="category" placeholder="Tools"></label></div><label>Description<textarea name="description" rows="3" placeholder="Short app description"></textarea></label><div class="two"><label>Icon / emoji<input name="icon" value="📦" maxlength="12"></label><label>APK file<input name="apk" type="file" accept=".apk,application/vnd.android.package-archive" required></label></div><button class="primary">＋ Upload APK</button><div id="uploadStatus" class="muted"></div></form><h3>Manage apps</h3><div id="manageList" class="manage-list"></div></div></div>
+<script src="/app.js"></script></body></html>
